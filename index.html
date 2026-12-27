@@ -127,6 +127,13 @@ footer a:hover{color:var(--haze)}
 .asks li::marker{color:var(--ember)}
 .mail-big{font-family:var(--display);font-weight:700;font-size:clamp(1.15rem,4.4vw,1.6rem);color:var(--ember);word-break:break-all}
 
+.sign-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.sign-item{display:grid;gap:.7rem;align-content:start;border:1px solid var(--line);border-radius:14px;padding:1.1rem}
+.sign-item b{font-family:var(--display);font-weight:700;font-size:1.1rem;line-height:1.25}
+.sign-price{font-family:var(--display);font-weight:700;font-size:1.7rem;line-height:1;color:var(--ember)}
+.sign-item .btn{justify-content:center;margin-top:.2rem}
+@media (max-width:560px){.sign-grid{grid-template-columns:1fr}}
+
 /* Leseprobe */
 .sample .wrap{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(1.8rem,5vw,4rem);align-items:center}
 .sample-cover{position:relative;justify-self:center;max-width:240px;cursor:pointer;border:0;background:none;padding:0}
@@ -168,6 +175,7 @@ footer a:hover{color:var(--haze)}
     <a class="mark" href="#start">Daniel Bäslack</a>
     <nav class="nav" aria-label="Hauptmenü">
       <a href="#leseprobe">Leseprobe</a>
+      <a href="#signiert">Signiert</a>
       <a href="#gefunden">Buch gefunden?</a>
       <a href="#autor">Autor</a>
       <details class="menu" id="menu">
@@ -223,6 +231,7 @@ footer a:hover{color:var(--haze)}
           <a class="chip main" href="https://www.amazon.de/dp/B0H1QKLNK9" target="_blank" rel="noopener">Kindle eBook</a>
           <a class="chip" href="https://www.amazon.de/dp/B0HG688Y1Y" target="_blank" rel="noopener">Taschenbuch</a>
           <a class="chip" href="https://www.amazon.de/dp/B0HGLF7QZX" target="_blank" rel="noopener">Gebundene Ausgabe</a>
+          <a class="chip" href="#signiert">Signiert mit Widmung</a>
         </div>
         <p class="hint">33 Kapitel und Epilog · 273 Seiten · mit Kindle+ ohne Aufpreis lesen</p>
       </div>
@@ -253,6 +262,7 @@ footer a:hover{color:var(--haze)}
         <p>Die Fortsetzung erzählt, was aus der Familie vom Tegernsee geworden ist. Man kann sie für sich lesen, noch stärker wirkt sie nach Band 1.</p>
         <div class="actions">
           <a class="btn btn-primary" id="b2-btn" href="https://amzn.eu/d/0cq6FaCT" target="_blank" rel="noopener">Jetzt kaufen →</a>
+          <a class="btn btn-ghost" href="#signiert">Signiert mit Widmung</a>
         </div>
         <p class="hint" id="b2-hint">Als eBook für deinen Kindle oder die kostenlose Kindle-App.</p>
       </div>
@@ -273,6 +283,40 @@ footer a:hover{color:var(--haze)}
           <a class="btn btn-primary" href="https://amzn.eu/d/08ixRpJm" target="_blank" rel="noopener" data-goatcounter-click="klick-misanthrop">Jetzt kaufen →</a>
         </div>
         <p class="hint">Als eBook – mit Kindle+ ohne Aufpreis lesen – und als Taschenbuch.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="signed" id="signiert">
+    <div class="wrap">
+      <div class="found-card">
+        <p class="eyebrow">Signiert &amp; persönlich</p>
+        <h2>Dein Buch mit Widmung</h2>
+        <p class="lead">Für dich selbst oder als Geschenk: Ich schreibe deinen Wunschtext von Hand ins Buch, signiere es und schicke es dir nach Hause.</p>
+        <div class="sign-grid">
+          <div class="sign-item">
+            <b>Sommer 2050</b>
+            <span class="hint">Band 1 · Taschenbuch</span>
+            <span class="sign-price">20 €</span>
+            <span class="hint">Buch 13,95 € + Widmung, Verpackung und Versand 6,05 €</span>
+            <a class="btn btn-primary" href="mailto:kontakt@danielbaeslack.de?subject=Signiertes%20Buch%3A%20Der%20letzte%20%3F%21%20Sommer%202050&amp;body=Hallo%20Daniel%2C%0D%0A%0D%0Aich%20m%C3%B6chte%20gern%20ein%20signiertes%20Taschenbuch%20anfragen%3A%20Der%20letzte%20%3F%21%20Sommer%202050%20%2820%20Euro%20inklusive%20Versand%29.%0D%0A%0D%0AWidmung%20f%C3%BCr%20%28Name%29%3A%0D%0AMein%20Wunschtext%3A%0D%0A%0D%0ALieferadresse%20%28nur%20Deutschland%29%3A%0D%0AName%3A%0D%0AStra%C3%9Fe%2C%20Hausnummer%3A%0D%0APLZ%2C%20Ort%3A%0D%0A%0D%0AViele%20Gr%C3%BC%C3%9Fe%0D%0A" data-goatcounter-click="signiert-2050">Per E-Mail anfragen</a>
+          </div>
+          <div class="sign-item">
+            <b>Sommer 2070</b>
+            <span class="hint">Band 2 · Taschenbuch</span>
+            <span class="sign-price">20 €</span>
+            <span class="hint">Buch 14,95 € + Widmung, Verpackung und Versand 5,05 €</span>
+            <a class="btn btn-primary" href="mailto:kontakt@danielbaeslack.de?subject=Signiertes%20Buch%3A%20Der%20letzte%20%3F%21%20Sommer%202070&amp;body=Hallo%20Daniel%2C%0D%0A%0D%0Aich%20m%C3%B6chte%20gern%20ein%20signiertes%20Taschenbuch%20anfragen%3A%20Der%20letzte%20%3F%21%20Sommer%202070%20%2820%20Euro%20inklusive%20Versand%29.%0D%0A%0D%0AWidmung%20f%C3%BCr%20%28Name%29%3A%0D%0AMein%20Wunschtext%3A%0D%0A%0D%0ALieferadresse%20%28nur%20Deutschland%29%3A%0D%0AName%3A%0D%0AStra%C3%9Fe%2C%20Hausnummer%3A%0D%0APLZ%2C%20Ort%3A%0D%0A%0D%0AViele%20Gr%C3%BC%C3%9Fe%0D%0A" data-goatcounter-click="signiert-2070">Per E-Mail anfragen</a>
+          </div>
+        </div>
+        <ul class="asks">
+          <li>Schreib mir, welches Buch du möchtest, für wen die Widmung ist und deinen Wunschtext (gern ein, zwei Sätze).</li>
+          <li>Ich antworte dir mit Liefertermin und Zahlungsdaten. Habe ich das Buch gerade nicht hier, kann es bis zu 6 Wochen dauern. Erst wenn du danach zusagst, ist deine Bestellung verbindlich.</li>
+          <li>Sobald deine Zahlung da ist, schreibe ich die Widmung und schicke das Buch los.</li>
+        </ul>
+        <p>Der Button öffnet nichts? Dann schreib mir direkt an</p>
+        <p class="mail-big">kontakt@danielbaeslack.de</p>
+        <p class="hint">Endpreis pro Buch, Versand nur innerhalb Deutschlands. Weil jedes Buch mit deinem Wunschtext persönlich für dich gewidmet wird, besteht kein Widerrufsrecht (§ 312g Abs. 2 Nr. 1 BGB). Deine Rechte bei Mängeln oder Transportschäden bleiben unberührt. <a href="impressum.html#datenschutz">Hinweise zum Datenschutz</a></p>
       </div>
     </div>
   </section>
